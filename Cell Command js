@@ -1,0 +1,2 @@
+<button onclick="commandCell()">Command Cell</button>
+<p>Score: <span id="score">0</span></p>
