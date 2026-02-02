@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cell Command</title>
+</head>
+<body style="text-align:center;font-family:Arial;">
+  <h1>🧬 Cell Command</h1>
+  <p>Control the cell! Click to gain energy.</p>
+
+  <button onclick="energy++ ; update()">Generate ATP</button>
+  <h2 id="score">Energy: 0</h2>
+
+  <script>
+    let energy = 0;
+    function update(){
+      document.getElementById("score").innerText = "Energy: " + energy;
+    }
+  </script>
+</body>
+</html>
